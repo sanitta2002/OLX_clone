@@ -1,0 +1,81 @@
+/* postAd.css */
+
+.postad-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border-radius: 10px;
+  background-color: #fdfdfd;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.postad-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 24px;
+  color: #333;
+}
+
+.postad-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.postad-form input,
+.postad-form select,
+.postad-form textarea {
+  padding: 0.75rem;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.postad-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.postad-form input[type="file"] {
+  padding: 0.4rem;
+  border: none;
+}
+
+.postad-form button {
+  background-color: #082b0b;
+  color: white;
+  font-size: 16px;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.postad-form button:hover {
+  background-color: #082b0b;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .postad-container {
+    padding: 1rem;
+  }
+}
+
+.arrowimg{
+   width: 20px;
+   height: 20px;
+   margin-left: 3rem;
+   margin-top: 3rem;
+   cursor: pointer;
+}
+
+.btn{
+  background-color: white;
+  color: blue;
+}
+
+

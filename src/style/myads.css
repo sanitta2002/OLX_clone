@@ -1,0 +1,231 @@
+.container {
+  padding: 20px;
+  align-items: center;
+  
+}
+
+.load{
+    width: 70rem;
+    height: 30rem;
+    align-items: center;
+    justify-items: center;
+
+}
+
+.heading {
+  font-size: 24px;
+  margin-bottom: 16px;
+  
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid gray;
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  transition: box-shadow 0.3s ease;
+  background-color: #fdfdfd;
+}
+
+.card:hover {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.detail {
+  color: #555;
+  font-size: 0.95rem;
+  margin: 0.3rem 0;
+}
+
+.card button {
+  margin-right: 8px;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background-color: rgb(18, 46, 18);
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nopost{
+    margin-left: 34rem;
+}
+
+
+
+/* Modal backdrop */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Modal container */
+.modal {
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal heading */
+.modal h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+  color: #333;
+}
+
+/* Input and textarea */
+.modal input[type="text"],
+.modal input[type="number"],
+.modal textarea,
+.modal select {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+}
+
+/* File input - hide default */
+.modal input[type="file"] {
+  margin-bottom: 1rem;
+}
+
+/* Buttons */
+
+.modal button {
+   padding: 0.6rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  gap: 1rem;
+  transition: background 0.3s;
+}
+
+.modal button[type="submit"] {
+  background-color: #081504dc;
+  color: white;
+}
+
+.modal button[type="submit"]:hover {
+  background-color: #081504dc;
+}
+
+.modal button[type="button"] {
+  background-color: #081504dc;
+  color: white;
+}
+
+.modal button[type="button"]:hover {
+  background-color: #081504dc;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.link{
+  margin-left: 4rem;
+  text-decoration: none;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%; /* cards stretch to fit */
+    max-width: 100%;
+  }
+
+  .nopost {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .link {
+    margin-left: 0;
+    display: block;
+    text-align: center;
+    margin-top: 1rem;
+  }
+
+  .load {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Very small screens (phones <480px) */
+@media (max-width: 480px) {
+  .heading {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 16px;
+  }
+
+  .detail {
+    font-size: 0.85rem;
+    text-align: center;
+  }
+
+  .modal {
+    padding: 1rem;
+  }
+
+  .modal h3 {
+    font-size: 18px;
+  }
+
+  .modal button {
+    width: 100%; /* buttons full width on small screens */
+    margin-bottom: 0.5rem;
+  }
+}

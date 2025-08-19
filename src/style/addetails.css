@@ -1,0 +1,70 @@
+.ad-details-container {
+ 
+  margin: 50px;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", sans-serif;
+  animation: fadeIn 0.5s ease-in;
+  display: flex;
+
+}
+
+.ad-details-img {
+  width: 50%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+.ad-details-container li{
+  list-style: none;
+  padding: 0.1rem;
+}
+.ad-details-container h2 {
+  font-size: 28px;
+  color: #222;
+  margin-bottom: 16px;
+}
+
+.ad-details-container p {
+  font-size: 18px;
+  color: #444;
+  margin: 8px 0;
+}
+
+.ad-details-container strong {
+  color: #000;
+  font-weight: 600;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .ad-details-container {
+    flex-direction: column;   /* stack vertically */
+    align-items: center;      /* center items */
+  }
+
+  .ad-details-img {
+    width: 100%;              /* take full width */
+    max-height: 300px;        /* smaller height on mobile */
+    margin-bottom: 16px;
+  }
+
+  .ad-details-container h2 {
+    font-size: 22px;
+    /* text-align: center;       center title on mobile */
+  }
+
+  .ad-details-container p {
+    font-size: 16px;
+    /* text-align: center;       center text on mobile */
+  }
+}
+

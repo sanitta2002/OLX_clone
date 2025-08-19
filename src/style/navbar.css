@@ -1,0 +1,277 @@
+.navbar-container {
+  width: 100%;
+  background-color: #f7f8f9;
+  border-bottom: 1px solid #ddd;
+  padding: 0.75rem 2rem;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+ 
+}
+
+.navbar-logo {
+  width: 50px;
+  height: auto;
+  margin-right: 4rem;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  border: 2px solid #000000c3;
+  border-radius: 6px;
+  padding: 0.8rem 0.6rem;
+ margin-right: 4rem;
+}
+
+
+
+
+.search-icon,
+.arrow-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  
+}
+
+
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  border: 2px solid #000;
+  border-radius: 6px;
+  background-color: #fff;
+  overflow: hidden;
+  max-width: 600px;
+  width: 100%;
+  /* margin-right: 3rem; */
+}
+
+.search-input2 {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background-color: #f9f9f9;
+  margin-right: 3rem;
+  
+}
+
+.search-bar {
+  background-color: black;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  margin-right: 3rem;
+  
+}
+
+.search-icon2 {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.text {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  
+}
+.text p{
+    font-size:larger;
+    font-weight:bolder;
+    margin-left: 1rem;
+    
+}
+
+.arrow-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.fev{
+  margin-left: 1.5rem;
+}
+.fev img{
+   width: 28px;
+   height: 28px;
+   color: #000;
+}
+.chat{
+margin-left: 1.5rem;
+}
+
+.chat img{
+   width: 28px;
+   height: 28px;
+  
+}
+
+.bell{
+margin-left: 1.5rem;
+}
+
+.bell img{
+   width: 28px;
+   height: 28px;
+  
+}
+.Avata{
+  margin-left: 1.5rem;
+}
+
+.Avata img{
+   width: 50px;
+   height: 50px;
+}
+
+.sell{
+  margin-left: 2.5rem;
+}
+.sell img{
+  width: 100px;
+   height: 50px;
+}
+
+.arow{
+   margin-left: 1rem;
+}
+.arow img{
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* 📱 Mobile view */
+@media (max-width: 600px) {
+  .navbar {
+    flex-wrap: wrap;              /* allow wrapping */
+    justify-content: space-between;
+  }
+
+  .navbar-logo {
+    width: 40px;                  /* smaller logo */
+    margin-right: 0.5rem;
+  }
+
+  .search-wrapper {
+    order: 2;                     /* push below logo/icons */
+    width: 100%;                  /* full width */
+    margin-top: 0.5rem;
+  }
+
+  .search-input2 {
+    font-size: 0.9rem;            /* smaller font */
+    padding: 0.5rem;
+  }
+
+  .text p {
+    font-size: medium;
+    margin-left: 0.5rem;
+  }
+
+  .fev,
+  .chat,
+  .bell,
+  .Avata,
+  .sell {
+    margin-left: 0.8rem;          /* tighter spacing */
+  }
+
+  .fev img,
+  .chat img,
+  .bell img {
+    width: 22px;                  /* shrink icons */
+    height: 22px;
+  }
+
+  .Avata img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .sell img {
+    width: 80px;
+    height: 40px;
+  }
+}
+
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  cursor: pointer;
+  margin-left: auto; /* push to right */
+}
+
+.hamburger span {
+  display: block;
+  height: 3px;
+  width: 100%;
+  background: #000;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+
+.nav-links {
+  display: flex;
+  align-items: center;
+ 
+}
+
+/* 📱 Mobile styles */
+@media (max-width: 600px) {
+  .hamburger {
+    display: flex; /* show only on small screens */
+  }
+
+  .nav-links {
+    display: none; /* hidden by default */
+    flex-direction: column;
+    position: absolute;
+    top: 60px;   /* adjust depending on navbar height */
+    right: 10px;
+    background: #fff;
+    width: 200px;
+    padding: 1rem;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    z-index: 1000;
+  }
+
+  .nav-links.open {
+    display: flex; /* show when hamburger clicked */
+  }
+
+  /* Optional: animate hamburger into "X" */
+  .hamburger.active span:nth-child(1) {
+    transform: rotate(45deg) translateY(7px);
+  }
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active span:nth-child(3) {
+    transform: rotate(-45deg) translateY(-7px);
+  }
+}
